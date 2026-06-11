@@ -1,0 +1,13 @@
+<RCC>
+    <qresource prefix="/">
+        <file>assist-icon/app.svg</file>
+        <file>assist-icon/autoTest.svg</file>
+        <file>assist-icon/closeListen.svg</file>
+        <file>assist-icon/connectServer.svg</file>
+        <file>assist-icon/disonnectServer.svg</file>
+        <file>assist-icon/exit.svg</file>
+        <file>assist-icon/sendMessage.svg</file>
+        <file>assist-icon/startListen.svg</file>
+        <file>assist-icon/udp.svg</file>
+    </qresource>
+</RCC>
